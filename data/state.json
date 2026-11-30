@@ -10928,79 +10928,129 @@
       "published_at": "2026-11-29T20:21:54.850208+00:00",
       "telegram_message_id": 1370,
       "affiliate_url": null
+    },
+    "4bd0b63af97dc16f5fa57d13": {
+      "title": "Дешевые авиабилеты из Нижнего Новгорода в Москву: Нижний Новгород → Москва",
+      "store": "Aviasales",
+      "price": 1110.0,
+      "published_at": "2026-11-30T02:08:50.530139+00:00",
+      "telegram_message_id": 1371,
+      "affiliate_url": null
+    },
+    "8f3598872c736c5f08032d87": {
+      "title": "Набор игр \"Зомбицид: Белая смерть\": \"Летопись Зимнеграда\"",
+      "store": "Мир Хобби",
+      "price": 14975.0,
+      "published_at": "2026-11-30T02:08:53.290443+00:00",
+      "telegram_message_id": 1372,
+      "affiliate_url": null
+    },
+    "c5b36c54977130c40a956ead": {
+      "title": "Дешевые авиабилеты из Москвы в Ульяновск",
+      "store": "Aviasales",
+      "price": 1193.0,
+      "published_at": "2026-11-30T02:08:54.813107+00:00",
+      "telegram_message_id": 1373,
+      "affiliate_url": null
+    },
+    "7d008c1038fda560913a6035": {
+      "title": "Набор игр \"Зомбицид\": \"Зомби-вестерн\"",
+      "store": "Мир Хобби",
+      "price": 13095.0,
+      "published_at": "2026-11-30T02:08:57.590207+00:00",
+      "telegram_message_id": 1374,
+      "affiliate_url": null
+    },
+    "f87706c6e27b4b9156d50b18": {
+      "title": "Дешевые авиабилеты из Уфы в Магнитогорск",
+      "store": "Aviasales",
+      "price": 1433.0,
+      "published_at": "2026-11-30T02:08:59.102121+00:00",
+      "telegram_message_id": 1375,
+      "affiliate_url": null
+    },
+    "c3184dde4aee70e8fee0ceaf": {
+      "title": "Набор книг \"Ужас Аркхэма\": \"Неописуемые истории\"",
+      "store": "Мир Хобби",
+      "price": 1992.0,
+      "published_at": "2026-11-30T02:09:01.609354+00:00",
+      "telegram_message_id": 1376,
+      "affiliate_url": null
+    },
+    "601c69df50edb18e3c692840": {
+      "title": "Дешевые авиабилеты из Пскова в Москву",
+      "store": "Aviasales",
+      "price": 1589.0,
+      "published_at": "2026-11-30T02:09:03.116100+00:00",
+      "telegram_message_id": 1377,
+      "affiliate_url": null
+    },
+    "c85d7f7918fed9eb54a23dbc": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Минеральные Воды",
+      "store": "Aviasales",
+      "price": 1606.0,
+      "published_at": "2026-11-30T02:09:04.588955+00:00",
+      "telegram_message_id": 1378,
+      "affiliate_url": null
+    },
+    "81f1ff4c4d3fff077ab9889f": {
+      "title": "Дешевые авиабилеты из Нижнего Новгорода в Сочи",
+      "store": "Aviasales",
+      "price": 1606.0,
+      "published_at": "2026-11-30T02:09:06.087332+00:00",
+      "telegram_message_id": 1379,
+      "affiliate_url": null
+    },
+    "33e48aba5f9c5bd52274268a": {
+      "title": "Не бегите! Идите шагом! Как мы пережили Холокост",
+      "store": "Республика",
+      "price": 1050.0,
+      "published_at": "2026-11-30T02:09:09.342105+00:00",
+      "telegram_message_id": 1380,
+      "affiliate_url": null
+    },
+    "df7bbd0c9687ab62973aeffd": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Набережные Челны (Нижнекамск)",
+      "store": "Aviasales",
+      "price": 1837.0,
+      "published_at": "2026-11-30T02:09:10.833960+00:00",
+      "telegram_message_id": 1381,
+      "affiliate_url": null
+    },
+    "65352417622e5e960a31a758": {
+      "title": "Еретики: Как церковные распри создали мир, в котором мы живем",
+      "store": "Республика",
+      "price": 1090.0,
+      "published_at": "2026-11-30T02:09:12.961723+00:00",
+      "telegram_message_id": 1382,
+      "affiliate_url": null
+    },
+    "dfdff7919aaf7640333c20ba": {
+      "title": "Дешевые авиабилеты из Самары в Сочи",
+      "store": "Aviasales",
+      "price": 1873.0,
+      "published_at": "2026-11-30T02:09:14.462462+00:00",
+      "telegram_message_id": 1383,
+      "affiliate_url": null
+    },
+    "3b5454413c16c9f24f052919": {
+      "title": "Дешевые авиабилеты из Казани в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 1927.0,
+      "published_at": "2026-11-30T02:09:17.027735+00:00",
+      "telegram_message_id": 1384,
+      "affiliate_url": null
+    },
+    "06d148cc35c34e2a5307bcab": {
+      "title": "Украшения подвесные \"Ностальгия\", набор из 3 шт , 1 уп",
+      "store": "ВкусВилл",
+      "price": 765.0,
+      "published_at": "2026-11-30T02:09:19.715260+00:00",
+      "telegram_message_id": 1385,
+      "affiliate_url": null
     }
   },
   "recent_posts": [
-    {
-      "key": "2e8f9d98e23172593397e87e",
-      "published_at": "2026-11-22T23:30:54.091554+00:00",
-      "telegram_message_id": 1088
-    },
-    {
-      "key": "f6d229252a61487e64a66af6",
-      "published_at": "2026-11-22T23:30:55.693267+00:00",
-      "telegram_message_id": 1089
-    },
-    {
-      "key": "38d201abf1f78bfee6d67061",
-      "published_at": "2026-11-22T23:30:57.300856+00:00",
-      "telegram_message_id": 1090
-    },
-    {
-      "key": "1c586427cc07eb38bc2bea9b",
-      "published_at": "2026-11-22T23:30:58.931047+00:00",
-      "telegram_message_id": 1091
-    },
-    {
-      "key": "a70f70cb187548d9339ae17a",
-      "published_at": "2026-11-22T23:31:00.559070+00:00",
-      "telegram_message_id": 1092
-    },
-    {
-      "key": "5e30c8589ba99bf195b2d918",
-      "published_at": "2026-11-22T23:31:02.170899+00:00",
-      "telegram_message_id": 1093
-    },
-    {
-      "key": "f435150caad035db015051b7",
-      "published_at": "2026-11-22T23:31:03.779036+00:00",
-      "telegram_message_id": 1094
-    },
-    {
-      "key": "cb7029edd8c87a7f6795c1e4",
-      "published_at": "2026-11-22T23:31:05.391782+00:00",
-      "telegram_message_id": 1095
-    },
-    {
-      "key": "d6df470ffd075da19d549fda",
-      "published_at": "2026-11-22T23:31:07.015286+00:00",
-      "telegram_message_id": 1096
-    },
-    {
-      "key": "410f6d51efefd5496bd1813b",
-      "published_at": "2026-11-22T23:31:08.656703+00:00",
-      "telegram_message_id": 1097
-    },
-    {
-      "key": "ab06753ff10c30ccf5a62cea",
-      "published_at": "2026-11-22T23:31:10.275394+00:00",
-      "telegram_message_id": 1098
-    },
-    {
-      "key": "e7f197a5b051b424404fa9dc",
-      "published_at": "2026-11-22T23:31:11.886455+00:00",
-      "telegram_message_id": 1099
-    },
-    {
-      "key": "7a68d802a1fe49a2c2dd7ada",
-      "published_at": "2026-11-22T23:31:13.499994+00:00",
-      "telegram_message_id": 1100
-    },
-    {
-      "key": "ffdd43f2a900197bc851a7a5",
-      "published_at": "2026-11-22T23:31:15.113030+00:00",
-      "telegram_message_id": 1101
-    },
     {
       "key": "2f4d4b7cb93e8ce240ca5417",
       "published_at": "2026-11-23T07:14:38.221215+00:00",
@@ -12345,6 +12395,81 @@
       "key": "45427edd794f22c3539e4f10",
       "published_at": "2026-11-29T20:21:54.850208+00:00",
       "telegram_message_id": 1370
+    },
+    {
+      "key": "4bd0b63af97dc16f5fa57d13",
+      "published_at": "2026-11-30T02:08:50.530139+00:00",
+      "telegram_message_id": 1371
+    },
+    {
+      "key": "8f3598872c736c5f08032d87",
+      "published_at": "2026-11-30T02:08:53.290443+00:00",
+      "telegram_message_id": 1372
+    },
+    {
+      "key": "c5b36c54977130c40a956ead",
+      "published_at": "2026-11-30T02:08:54.813107+00:00",
+      "telegram_message_id": 1373
+    },
+    {
+      "key": "7d008c1038fda560913a6035",
+      "published_at": "2026-11-30T02:08:57.590207+00:00",
+      "telegram_message_id": 1374
+    },
+    {
+      "key": "f87706c6e27b4b9156d50b18",
+      "published_at": "2026-11-30T02:08:59.102121+00:00",
+      "telegram_message_id": 1375
+    },
+    {
+      "key": "c3184dde4aee70e8fee0ceaf",
+      "published_at": "2026-11-30T02:09:01.609354+00:00",
+      "telegram_message_id": 1376
+    },
+    {
+      "key": "601c69df50edb18e3c692840",
+      "published_at": "2026-11-30T02:09:03.116100+00:00",
+      "telegram_message_id": 1377
+    },
+    {
+      "key": "c85d7f7918fed9eb54a23dbc",
+      "published_at": "2026-11-30T02:09:04.588955+00:00",
+      "telegram_message_id": 1378
+    },
+    {
+      "key": "81f1ff4c4d3fff077ab9889f",
+      "published_at": "2026-11-30T02:09:06.087332+00:00",
+      "telegram_message_id": 1379
+    },
+    {
+      "key": "33e48aba5f9c5bd52274268a",
+      "published_at": "2026-11-30T02:09:09.342105+00:00",
+      "telegram_message_id": 1380
+    },
+    {
+      "key": "df7bbd0c9687ab62973aeffd",
+      "published_at": "2026-11-30T02:09:10.833960+00:00",
+      "telegram_message_id": 1381
+    },
+    {
+      "key": "65352417622e5e960a31a758",
+      "published_at": "2026-11-30T02:09:12.961723+00:00",
+      "telegram_message_id": 1382
+    },
+    {
+      "key": "dfdff7919aaf7640333c20ba",
+      "published_at": "2026-11-30T02:09:14.462462+00:00",
+      "telegram_message_id": 1383
+    },
+    {
+      "key": "3b5454413c16c9f24f052919",
+      "published_at": "2026-11-30T02:09:17.027735+00:00",
+      "telegram_message_id": 1384
+    },
+    {
+      "key": "06d148cc35c34e2a5307bcab",
+      "published_at": "2026-11-30T02:09:19.715260+00:00",
+      "telegram_message_id": 1385
     }
   ]
 }
