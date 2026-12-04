@@ -11608,149 +11608,121 @@
       "published_at": "2026-12-03T18:43:32.018919+00:00",
       "telegram_message_id": 1455,
       "affiliate_url": null
+    },
+    "b37f020cbf7eb3440bd758de": {
+      "title": "Дешевые авиабилеты из Пскова в Москву",
+      "store": "Aviasales",
+      "price": 1545.0,
+      "published_at": "2026-12-04T09:53:57.963149+00:00",
+      "telegram_message_id": 1456,
+      "affiliate_url": null
+    },
+    "ac610d045598c77b1f129f37": {
+      "title": "Дешевые авиабилеты из Самары в Казань",
+      "store": "Aviasales",
+      "price": 1614.0,
+      "published_at": "2026-12-04T09:53:59.433074+00:00",
+      "telegram_message_id": 1457,
+      "affiliate_url": null
+    },
+    "c6a0c7bfad36a5ba618a5269": {
+      "title": "Дешевые авиабилеты из Калининграда в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 1853.0,
+      "published_at": "2026-12-04T09:54:01.095126+00:00",
+      "telegram_message_id": 1458,
+      "affiliate_url": null
+    },
+    "d0b5a187aba7759c7146c1e9": {
+      "title": "Дешевые авиабилеты из Казани в Сухум",
+      "store": "Aviasales",
+      "price": 1937.0,
+      "published_at": "2026-12-04T09:54:02.595684+00:00",
+      "telegram_message_id": 1459,
+      "affiliate_url": null
+    },
+    "3c161876c7227598ed65f70b": {
+      "title": "Дешевые авиабилеты из Челябинска в Екатеринбург",
+      "store": "Aviasales",
+      "price": 1942.0,
+      "published_at": "2026-12-04T09:54:04.117848+00:00",
+      "telegram_message_id": 1460,
+      "affiliate_url": null
+    },
+    "90283a8fde5a844cf07c3266": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Челябинск",
+      "store": "Aviasales",
+      "price": 1950.0,
+      "published_at": "2026-12-04T09:54:05.598795+00:00",
+      "telegram_message_id": 1461,
+      "affiliate_url": null
+    },
+    "4bcfdb6dbaf8e881866f08d6": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Набережные Челны (Нижнекамск)",
+      "store": "Aviasales",
+      "price": 1990.0,
+      "published_at": "2026-12-04T09:54:07.085438+00:00",
+      "telegram_message_id": 1462,
+      "affiliate_url": null
+    },
+    "f57e42c8fd0da33171d556da": {
+      "title": "Дешевые авиабилеты из Казани в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 2028.0,
+      "published_at": "2026-12-04T09:54:08.641127+00:00",
+      "telegram_message_id": 1463,
+      "affiliate_url": null
+    },
+    "e7abfd1e7e9852add56acc7c": {
+      "title": "Дешевые авиабилеты из Москвы в Нижний Новгород",
+      "store": "Aviasales",
+      "price": 2081.0,
+      "published_at": "2026-12-04T09:54:10.113221+00:00",
+      "telegram_message_id": 1464,
+      "affiliate_url": null
+    },
+    "c20785dbb04f8500fc5adb52": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Минеральные Воды",
+      "store": "Aviasales",
+      "price": 2104.0,
+      "published_at": "2026-12-04T09:54:11.711916+00:00",
+      "telegram_message_id": 1465,
+      "affiliate_url": null
+    },
+    "c05e570ecc5e7831cfe73586": {
+      "title": "Дешевые авиабилеты из Сочи в Самару",
+      "store": "Aviasales",
+      "price": 2104.0,
+      "published_at": "2026-12-04T09:54:13.211537+00:00",
+      "telegram_message_id": 1466,
+      "affiliate_url": null
+    },
+    "54c33ddf7c8d8af5dfd5c44f": {
+      "title": "Дешевые авиабилеты из Минеральных Вод в Екатеринбург",
+      "store": "Aviasales",
+      "price": 2104.0,
+      "published_at": "2026-12-04T09:54:14.676676+00:00",
+      "telegram_message_id": 1467,
+      "affiliate_url": null
+    },
+    "5f7177b04730380f3380bda3": {
+      "title": "Дешевые авиабилеты из Санкт-Петербурга в Екатеринбург",
+      "store": "Aviasales",
+      "price": 2191.0,
+      "published_at": "2026-12-04T09:54:16.131183+00:00",
+      "telegram_message_id": 1468,
+      "affiliate_url": null
+    },
+    "bde3686b436c958a1b1de64b": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Сочи",
+      "store": "Aviasales",
+      "price": 2194.0,
+      "published_at": "2026-12-04T09:54:17.592525+00:00",
+      "telegram_message_id": 1469,
+      "affiliate_url": null
     }
   },
   "recent_posts": [
-    {
-      "key": "67214d05e9a6406ab7241751",
-      "published_at": "2026-11-26T21:51:46.618833+00:00",
-      "telegram_message_id": 1231
-    },
-    {
-      "key": "155d0a8e79d8b7ff0a660a6f",
-      "published_at": "2026-11-26T21:51:48.162800+00:00",
-      "telegram_message_id": 1232
-    },
-    {
-      "key": "2474eefe654683fccd1ba482",
-      "published_at": "2026-11-26T21:51:49.716730+00:00",
-      "telegram_message_id": 1233
-    },
-    {
-      "key": "e3f02f402312f2c21e80767a",
-      "published_at": "2026-11-26T21:51:51.270021+00:00",
-      "telegram_message_id": 1234
-    },
-    {
-      "key": "12ac744a9ba4a4bb1f71bf14",
-      "published_at": "2026-11-26T21:51:54.886978+00:00",
-      "telegram_message_id": 1235
-    },
-    {
-      "key": "beffa8c594e7f0d98f0d8940",
-      "published_at": "2026-11-26T21:51:56.437192+00:00",
-      "telegram_message_id": 1236
-    },
-    {
-      "key": "a0832ff13eb0edcc88ba4f11",
-      "published_at": "2026-11-26T21:51:57.998352+00:00",
-      "telegram_message_id": 1237
-    },
-    {
-      "key": "59a16c83bd3e2a629b8f871c",
-      "published_at": "2026-11-26T21:51:59.598213+00:00",
-      "telegram_message_id": 1238
-    },
-    {
-      "key": "02b6626efa1d0921841bd8d2",
-      "published_at": "2026-11-26T21:52:01.151725+00:00",
-      "telegram_message_id": 1239
-    },
-    {
-      "key": "fbf8f686b8d1af606aa1daf2",
-      "published_at": "2026-11-26T21:52:02.700081+00:00",
-      "telegram_message_id": 1240
-    },
-    {
-      "key": "699d8b468bf10aded87b9435",
-      "published_at": "2026-11-26T21:52:04.257461+00:00",
-      "telegram_message_id": 1241
-    },
-    {
-      "key": "3815c121fadde7566cb80056",
-      "published_at": "2026-11-26T21:52:05.809966+00:00",
-      "telegram_message_id": 1242
-    },
-    {
-      "key": "d1f3b5b8e0935b2c3dda8e5a",
-      "published_at": "2026-11-26T21:52:07.375283+00:00",
-      "telegram_message_id": 1243
-    },
-    {
-      "key": "3d43c9e78e6b29fe63a1e4c7",
-      "published_at": "2026-11-26T21:52:09.537516+00:00",
-      "telegram_message_id": 1244
-    },
-    {
-      "key": "78fb5b9f678ed1f6647f1da7",
-      "published_at": "2026-11-27T04:03:04.743667+00:00",
-      "telegram_message_id": 1245
-    },
-    {
-      "key": "13678ebfbf964675bf87b060",
-      "published_at": "2026-11-27T04:03:06.269991+00:00",
-      "telegram_message_id": 1246
-    },
-    {
-      "key": "b2cd37f695e9ca0c680dcb92",
-      "published_at": "2026-11-27T04:03:07.825790+00:00",
-      "telegram_message_id": 1247
-    },
-    {
-      "key": "5b79fd7c248f84ab660a5ded",
-      "published_at": "2026-11-27T04:03:09.375644+00:00",
-      "telegram_message_id": 1248
-    },
-    {
-      "key": "ff6b89c375c0fb7bad57f7f8",
-      "published_at": "2026-11-27T04:03:12.591865+00:00",
-      "telegram_message_id": 1249
-    },
-    {
-      "key": "16a88c2a5333bf5eec089356",
-      "published_at": "2026-11-27T04:03:14.119916+00:00",
-      "telegram_message_id": 1250
-    },
-    {
-      "key": "d5dd831b6869a113b0d4a691",
-      "published_at": "2026-11-27T04:03:15.672158+00:00",
-      "telegram_message_id": 1251
-    },
-    {
-      "key": "9225c1e28427aad5d512bbb4",
-      "published_at": "2026-11-27T04:03:17.198024+00:00",
-      "telegram_message_id": 1252
-    },
-    {
-      "key": "b3de7605ff87334c06bf2f28",
-      "published_at": "2026-11-27T04:03:18.738404+00:00",
-      "telegram_message_id": 1253
-    },
-    {
-      "key": "2ff9da642957e09107bee614",
-      "published_at": "2026-11-27T04:03:20.299733+00:00",
-      "telegram_message_id": 1254
-    },
-    {
-      "key": "567620568c837842bda4f493",
-      "published_at": "2026-11-27T04:03:21.819370+00:00",
-      "telegram_message_id": 1255
-    },
-    {
-      "key": "348740a133cb2c88abf6d5ef",
-      "published_at": "2026-11-27T04:03:23.382687+00:00",
-      "telegram_message_id": 1256
-    },
-    {
-      "key": "088955afa8ce70eb1666255f",
-      "published_at": "2026-11-27T04:03:24.902183+00:00",
-      "telegram_message_id": 1257
-    },
-    {
-      "key": "4355a78f84ec9263a1eff774",
-      "published_at": "2026-11-27T04:03:26.414653+00:00",
-      "telegram_message_id": 1258
-    },
     {
       "key": "a69b785cf2f3d08b818d18b0",
       "published_at": "2026-11-27T14:12:44.629821+00:00",
@@ -12735,6 +12707,76 @@
       "key": "41325684aee89819d8fe005a",
       "published_at": "2026-12-03T18:43:32.018919+00:00",
       "telegram_message_id": 1455
+    },
+    {
+      "key": "b37f020cbf7eb3440bd758de",
+      "published_at": "2026-12-04T09:53:57.963149+00:00",
+      "telegram_message_id": 1456
+    },
+    {
+      "key": "ac610d045598c77b1f129f37",
+      "published_at": "2026-12-04T09:53:59.433074+00:00",
+      "telegram_message_id": 1457
+    },
+    {
+      "key": "c6a0c7bfad36a5ba618a5269",
+      "published_at": "2026-12-04T09:54:01.095126+00:00",
+      "telegram_message_id": 1458
+    },
+    {
+      "key": "d0b5a187aba7759c7146c1e9",
+      "published_at": "2026-12-04T09:54:02.595684+00:00",
+      "telegram_message_id": 1459
+    },
+    {
+      "key": "3c161876c7227598ed65f70b",
+      "published_at": "2026-12-04T09:54:04.117848+00:00",
+      "telegram_message_id": 1460
+    },
+    {
+      "key": "90283a8fde5a844cf07c3266",
+      "published_at": "2026-12-04T09:54:05.598795+00:00",
+      "telegram_message_id": 1461
+    },
+    {
+      "key": "4bcfdb6dbaf8e881866f08d6",
+      "published_at": "2026-12-04T09:54:07.085438+00:00",
+      "telegram_message_id": 1462
+    },
+    {
+      "key": "f57e42c8fd0da33171d556da",
+      "published_at": "2026-12-04T09:54:08.641127+00:00",
+      "telegram_message_id": 1463
+    },
+    {
+      "key": "e7abfd1e7e9852add56acc7c",
+      "published_at": "2026-12-04T09:54:10.113221+00:00",
+      "telegram_message_id": 1464
+    },
+    {
+      "key": "c20785dbb04f8500fc5adb52",
+      "published_at": "2026-12-04T09:54:11.711916+00:00",
+      "telegram_message_id": 1465
+    },
+    {
+      "key": "c05e570ecc5e7831cfe73586",
+      "published_at": "2026-12-04T09:54:13.211537+00:00",
+      "telegram_message_id": 1466
+    },
+    {
+      "key": "54c33ddf7c8d8af5dfd5c44f",
+      "published_at": "2026-12-04T09:54:14.676676+00:00",
+      "telegram_message_id": 1467
+    },
+    {
+      "key": "5f7177b04730380f3380bda3",
+      "published_at": "2026-12-04T09:54:16.131183+00:00",
+      "telegram_message_id": 1468
+    },
+    {
+      "key": "bde3686b436c958a1b1de64b",
+      "published_at": "2026-12-04T09:54:17.592525+00:00",
+      "telegram_message_id": 1469
     }
   ]
 }
