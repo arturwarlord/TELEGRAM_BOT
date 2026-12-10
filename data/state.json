@@ -13344,6 +13344,118 @@
       "published_at": "2026-12-09T19:22:38.303408+00:00",
       "telegram_message_id": 1672,
       "affiliate_url": null
+    },
+    "0ec4cd544f451c5761757a3d": {
+      "title": "Дешевые авиабилеты из Санкт-Петербурга в Калининград",
+      "store": "Aviasales",
+      "price": 1194.0,
+      "published_at": "2026-12-10T08:32:57.532403+00:00",
+      "telegram_message_id": 1673,
+      "affiliate_url": null
+    },
+    "24296cd53550e799c105a25f": {
+      "title": "Дешевые авиабилеты из Казани в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 1270.0,
+      "published_at": "2026-12-10T08:32:58.996970+00:00",
+      "telegram_message_id": 1674,
+      "affiliate_url": null
+    },
+    "3f08ce4ed2c5a63bb037ee34": {
+      "title": "Дешевые авиабилеты из Пскова в Москву",
+      "store": "Aviasales",
+      "price": 1388.0,
+      "published_at": "2026-12-10T08:33:00.504299+00:00",
+      "telegram_message_id": 1675,
+      "affiliate_url": null
+    },
+    "cab6ece95cda633a7d48aafd": {
+      "title": "Дешевые авиабилеты из Калининграда в Москву",
+      "store": "Aviasales",
+      "price": 1694.0,
+      "published_at": "2026-12-10T08:33:01.978481+00:00",
+      "telegram_message_id": 1676,
+      "affiliate_url": null
+    },
+    "75e464692bdf25724d010381": {
+      "title": "Дешевые авиабилеты из Калининграда в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 1694.0,
+      "published_at": "2026-12-10T08:33:03.444524+00:00",
+      "telegram_message_id": 1677,
+      "affiliate_url": null
+    },
+    "bdbae9f9242137661acfe41c": {
+      "title": "Дешевые авиабилеты из Челябинска в Екатеринбург",
+      "store": "Aviasales",
+      "price": 1942.0,
+      "published_at": "2026-12-10T08:33:04.953546+00:00",
+      "telegram_message_id": 1678,
+      "affiliate_url": null
+    },
+    "cad8b912f30cbd5541c858a1": {
+      "title": "Дешевые авиабилеты из Казани в Сухум",
+      "store": "Aviasales",
+      "price": 1945.0,
+      "published_at": "2026-12-10T08:33:06.554247+00:00",
+      "telegram_message_id": 1679,
+      "affiliate_url": null
+    },
+    "d92751a9092dc93d09629bd5": {
+      "title": "Дешевые авиабилеты из Екатеринбурга в Челябинск",
+      "store": "Aviasales",
+      "price": 1950.0,
+      "published_at": "2026-12-10T08:33:08.026385+00:00",
+      "telegram_message_id": 1680,
+      "affiliate_url": null
+    },
+    "ed203c5719bc2e19e58290b5": {
+      "title": "Дешевые авиабилеты из Сочи в Самару",
+      "store": "Aviasales",
+      "price": 2104.0,
+      "published_at": "2026-12-10T08:33:09.485388+00:00",
+      "telegram_message_id": 1681,
+      "affiliate_url": null
+    },
+    "24bf7360f766d9e2f6a61c90": {
+      "title": "Дешевые авиабилеты из Сочи в Екатеринбург",
+      "store": "Aviasales",
+      "price": 2194.0,
+      "published_at": "2026-12-10T08:33:12.095382+00:00",
+      "telegram_message_id": 1682,
+      "affiliate_url": null
+    },
+    "65bb44bcdc7f4b00aa3e9fb4": {
+      "title": "Дешевые авиабилеты из Уфы в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 2194.0,
+      "published_at": "2026-12-10T08:33:13.546422+00:00",
+      "telegram_message_id": 1683,
+      "affiliate_url": null
+    },
+    "74abce2ac83c40816412fefc": {
+      "title": "Дешевые авиабилеты из Санкт-Петербурга в Мурманск",
+      "store": "Aviasales",
+      "price": 2220.0,
+      "published_at": "2026-12-10T08:33:15.016082+00:00",
+      "telegram_message_id": 1684,
+      "affiliate_url": null
+    },
+    "d76a898fec4d671c5aa8a805": {
+      "title": "Дешевые авиабилеты из Челябинска в Санкт-Петербург",
+      "store": "Aviasales",
+      "price": 2294.0,
+      "published_at": "2026-12-10T08:33:16.519957+00:00",
+      "telegram_message_id": 1685,
+      "affiliate_url": null
+    },
+    "d3c5e47a656c38c8795057b6": {
+      "title": "Дешевые авиабилеты из Самары в Казань",
+      "store": "Aviasales",
+      "price": 2388.0,
+      "published_at": "2026-12-10T08:33:17.978203+00:00",
+      "telegram_message_id": 1686,
+      "affiliate_url": null
     }
   },
   "recent_posts": [
@@ -14501,6 +14613,76 @@
       "key": "6fb311598fb109a67da40915",
       "published_at": "2026-12-09T19:22:38.303408+00:00",
       "telegram_message_id": 1672
+    },
+    {
+      "key": "0ec4cd544f451c5761757a3d",
+      "published_at": "2026-12-10T08:32:57.532403+00:00",
+      "telegram_message_id": 1673
+    },
+    {
+      "key": "24296cd53550e799c105a25f",
+      "published_at": "2026-12-10T08:32:58.996970+00:00",
+      "telegram_message_id": 1674
+    },
+    {
+      "key": "3f08ce4ed2c5a63bb037ee34",
+      "published_at": "2026-12-10T08:33:00.504299+00:00",
+      "telegram_message_id": 1675
+    },
+    {
+      "key": "cab6ece95cda633a7d48aafd",
+      "published_at": "2026-12-10T08:33:01.978481+00:00",
+      "telegram_message_id": 1676
+    },
+    {
+      "key": "75e464692bdf25724d010381",
+      "published_at": "2026-12-10T08:33:03.444524+00:00",
+      "telegram_message_id": 1677
+    },
+    {
+      "key": "bdbae9f9242137661acfe41c",
+      "published_at": "2026-12-10T08:33:04.953546+00:00",
+      "telegram_message_id": 1678
+    },
+    {
+      "key": "cad8b912f30cbd5541c858a1",
+      "published_at": "2026-12-10T08:33:06.554247+00:00",
+      "telegram_message_id": 1679
+    },
+    {
+      "key": "d92751a9092dc93d09629bd5",
+      "published_at": "2026-12-10T08:33:08.026385+00:00",
+      "telegram_message_id": 1680
+    },
+    {
+      "key": "ed203c5719bc2e19e58290b5",
+      "published_at": "2026-12-10T08:33:09.485388+00:00",
+      "telegram_message_id": 1681
+    },
+    {
+      "key": "24bf7360f766d9e2f6a61c90",
+      "published_at": "2026-12-10T08:33:12.095382+00:00",
+      "telegram_message_id": 1682
+    },
+    {
+      "key": "65bb44bcdc7f4b00aa3e9fb4",
+      "published_at": "2026-12-10T08:33:13.546422+00:00",
+      "telegram_message_id": 1683
+    },
+    {
+      "key": "74abce2ac83c40816412fefc",
+      "published_at": "2026-12-10T08:33:15.016082+00:00",
+      "telegram_message_id": 1684
+    },
+    {
+      "key": "d76a898fec4d671c5aa8a805",
+      "published_at": "2026-12-10T08:33:16.519957+00:00",
+      "telegram_message_id": 1685
+    },
+    {
+      "key": "d3c5e47a656c38c8795057b6",
+      "published_at": "2026-12-10T08:33:17.978203+00:00",
+      "telegram_message_id": 1686
     }
   ]
 }
